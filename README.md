@@ -29,12 +29,14 @@
 
 ## 실행 방법
 
+**가장 간단한 방법**: `dev.bat` 파일을 더블클릭
+
+또는 터미널에서:
+
 ```bash
 npm install
 npm run dev
 ```
-
-또는
 
 ```powershell
 node .\node_modules\vite\bin\vite.js
